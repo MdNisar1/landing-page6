@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+     height: 100%;
+     width: 100%;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+.navbar .links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: url('https://picsum.photos/1400/800?travel') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+.hero h1 {
+    font-size: 48px;
+}
+.hero p {
+    margin: 10px 0;
+}
+.btn {
+    padding: 10px 20px;
+    background: #ff9800;
+    color: white;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+/* Places */
+.places {
+    text-align: center;
+    padding: 40px 20px;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.card {
+    background: #fafafa;
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* About */
+.about {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Contact */
+.contact {
+    padding: 40px 20px;
+    text-align: center;
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+    gap: 10px;
+}
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .navbar .links {
+        flex-direction: column;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+}
